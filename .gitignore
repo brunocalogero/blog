@@ -7,12 +7,14 @@ node_modules/
 package-lock.json
 
 # Dev/Build Artifacts
-/dist/
+dist
 /storybook-static/
 coverage/
 jsconfig.json
 package.json-e
 .nuxt
+.output
+.data
 
 # Log Files
 *.log

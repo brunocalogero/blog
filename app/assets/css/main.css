@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.35s;
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+
+.prose li > div {
+  margin-block: 0.75em;
+}
